@@ -1,0 +1,19 @@
+# Hireal Zypher Agent
+
+> Hireal Zypher Agent is a minimal AI agent written in TypeScript for Deno. It uses the Zypher agent framework (@zypher/agent) with Anthropic Claude (claude-sonnet-4-20250514) as the model and the Firecrawl MCP server as a web-crawling tool, runs a research task (by default "Find latest AI news") and streams the agent's events to the terminal. It was built for Hireal.
+
+- What it is: a command-line AI agent example / prototype using MCP tools
+- Stack: Deno 2, TypeScript, @zypher/agent (JSR), Anthropic Claude, Firecrawl MCP, rxjs-for-await
+- Run: set ANTHROPIC_API_KEY and FIRECRAWL_API_KEY, then `deno task start` (or `deno task dev` for watch mode)
+- Related product: Hunter by Hireal, https://www.hiagent.pro
+
+## Docs
+
+- [README](https://github.com/SimonSaysGiveMeSmile/hireal-zypher/blob/main/README.md): setup, usage and examples
+- [main.ts](https://github.com/SimonSaysGiveMeSmile/hireal-zypher/blob/main/main.ts): the whole agent (model provider, MCP server registration, task, event stream)
+- [deno.json](https://github.com/SimonSaysGiveMeSmile/hireal-zypher/blob/main/deno.json): tasks and imports
+
+## Optional
+
+- [Zypher documentation](https://zypher.dev)
+- [Firecrawl](https://firecrawl.dev)
